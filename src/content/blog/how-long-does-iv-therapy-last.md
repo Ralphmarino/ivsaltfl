@@ -71,7 +71,7 @@ Yes, and it is worth being precise about what "work" means, because this industr
 
 **Rapid rehydration is not controversial.** <a href="https://my.clevelandclinic.org/health/treatments/21635-iv-fluids" target="_blank" rel="noopener noreferrer">IV fluids are how hospitals have treated dehydration</a> for the better part of a century, precisely because they work faster and more completely than drinking. The <a href="https://health.clevelandclinic.org/iv-vitamin-therapy" target="_blank" rel="noopener noreferrer">Cleveland Clinic notes that IV delivery sends nutrients directly into your bloodstream</a>, bypassing the digestive system entirely, with nearly 100 percent of the dose absorbed. Compare that to oral fluids and supplements, where gut health, nausea, and metabolism all take a cut.
 
-If your goal is [bouncing back from dehydration](/blog/iv-hydration-therapy-treasure-coast/) caused by heat, a stomach bug, travel, exercise, or a long night, IV hydration does exactly what it says.
+If your goal is [bouncing back from dehydration](/blog/iv-hydration-therapy-treasure-coast/) caused by heat, a stomach bug, travel, exercise, or a long night, IV hydration does exactly what it says. A rough [holiday hangover](/blog/holiday-stress-iv-therapy/) counts too.
 
 ### What is promising but less proven
 
